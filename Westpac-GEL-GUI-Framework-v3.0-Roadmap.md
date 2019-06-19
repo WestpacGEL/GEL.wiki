@@ -4,12 +4,14 @@ Marking draft completion, for further discussion and review.
 - [ ] @westpac/alert
 - [ ] @westpac/badge
 - [ ] @westpac/breadcrumb
-- [ ] @westpac/button
-- [ ] @westpac/button-group: (NEW — standalone, no longer part of Button) 
+- [x] @westpac/button
+- [x] @westpac/button-group: (NEW — standalone, no longer part of Button) 
+- [x] @westpac/core: (likely providing font, colours and text-styling?)
 - [ ] @westpac/form-base
 - [ ] @westpac/form-check
 - [ ] @westpac/form-pod
-- [ ] @westpac/icon
+- [x] @westpac/grid
+- [x] @westpac/icon
 - [ ] @westpac/image
 - [ ] @westpac/input-field
 - [ ] @westpac/input-group
@@ -25,16 +27,12 @@ Marking draft completion, for further discussion and review.
 - [ ] @westpac/progress-rope
 - [ ] @westpac/switch
 - [ ] @westpac/symbol
-- [ ] @westpac/tabcordion
+- [x] @westpac/tabcordion
 - [ ] @westpac/table
 - [ ] @westpac/template
 - [ ] @westpac/text-extension
 - [ ] @westpac/tooltip
 - [ ] @westpac/well
-- [ ] @westpac/colors
-- [ ] @westpac/fonts
-- [ ] @westpac/grid
-- [ ] @westpac/text-styling
 
 ## Previous components
 Marked where likely unnecessary going forward.
@@ -71,8 +69,8 @@ Marked where likely unnecessary going forward.
 - GUI-text-extensions
 - GUI-tooltips
 - GUI-wells
-- GUI_colors
-- GUI_fonts
+- ~~GUI_colors~~: Part of @westpac/core?
+- ~~GUI_fonts~~: Part of @westpac/core?
 - GUI_grid
 - ~~GUI_javascript-helpers~~
-- GUI_text-styling
+- ~~GUI_text-styling~~: Part of @westpac/core?
