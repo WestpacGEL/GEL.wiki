@@ -68,7 +68,7 @@ Marked where likely unnecessary going forward.
 - GUI-images
 - GUI-input-fields
 - GUI-input-groups
-- ~~GUI-labels~~: Merge into Badge?
+- GUI-labels
 - GUI-list-groups
 - GUI-lists
 - GUI-logos
