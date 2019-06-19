@@ -2,7 +2,7 @@
 ## New components
 Marking draft completion, for further discussion and review.
 - [ ] @westpac/alert
-- [ ] @westpac/badge
+- [x] @westpac/badge
 - [ ] @westpac/breadcrumb
 - [x] @westpac/button
 - [x] @westpac/button-group: (NEW — standalone, no longer part of Button) 
