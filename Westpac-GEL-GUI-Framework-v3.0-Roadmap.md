@@ -3,9 +3,29 @@
 Marking draft completion, for further discussion and review.
 - [ ] @westpac/alert
 - [x] @westpac/badge
+  - [x] Default
+  - [x] Links
+  - [x] Buttons
+  - [ ] Lists
 - [ ] @westpac/breadcrumb
 - [x] @westpac/button
+  - [x] Default
+  - [x] Tags
+  - [x] Soft
+  - [x] Disabled state
+  - [x] Active state
+  - [x] Block
+  - [ ] Responsive block
+  - [x] Sizing
+  - [ ] Responsive sizing
+  - [x] Icons
+  - [x] Justify: (NEW)
+  - [ ] Button dropdowns
 - [x] @westpac/button-group: (NEW — standalone, no longer part of Button) 
+  - [x] Default
+  - [x] Sizing
+  - [x] Block
+  - [x] Icons
 - [x] @westpac/core: (likely providing font, colours and text-styling?)
 - [ ] @westpac/form-base
 - [ ] @westpac/form-check
@@ -48,7 +68,7 @@ Marked where likely unnecessary going forward.
 - GUI-images
 - GUI-input-fields
 - GUI-input-groups
-- GUI-labels
+- ~~GUI-labels~~: Merge into Badge?
 - GUI-list-groups
 - GUI-lists
 - GUI-logos
