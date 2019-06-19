@@ -1,0 +1,78 @@
+# Components
+## New components
+Marking draft completion, for further discussion and review.
+- [ ] @westpac/alert
+- [ ] @westpac/badge
+- [ ] @westpac/breadcrumb
+- [ ] @westpac/button
+- [ ] @westpac/button-group: (NEW — standalone, no longer part of Button) 
+- [ ] @westpac/form-base
+- [ ] @westpac/form-check
+- [ ] @westpac/form-pod
+- [ ] @westpac/icon
+- [ ] @westpac/image
+- [ ] @westpac/input-field
+- [ ] @westpac/input-group
+- [ ] @westpac/label
+- [ ] @westpac/list-group
+- [ ] @westpac/list
+- [ ] @westpac/logo
+- [ ] @westpac/modal
+- [ ] @westpac/pagination
+- [ ] @westpac/panel
+- [ ] @westpac/popover
+- [ ] @westpac/progress-bar
+- [ ] @westpac/progress-rope
+- [ ] @westpac/switch
+- [ ] @westpac/symbol
+- [ ] @westpac/tabcordion
+- [ ] @westpac/table
+- [ ] @westpac/template
+- [ ] @westpac/text-extension
+- [ ] @westpac/tooltip
+- [ ] @westpac/well
+- [ ] @westpac/colors
+- [ ] @westpac/fonts
+- [ ] @westpac/grid
+- [ ] @westpac/text-styling
+
+## Previous components
+Marked where likely unnecessary going forward.
+- ~~GUI-accessibility-helpers~~
+- GUI-alerts
+- GUI-badges
+- GUI-breadcrumbs
+- GUI-buttons
+- GUI-form-base
+- GUI-form-checks
+- GUI-form-pods
+- GUI-icons
+- GUI-images
+- GUI-input-fields
+- GUI-input-groups
+- GUI-labels
+- GUI-list-groups
+- GUI-lists
+- GUI-logos
+- GUI-modals
+- GUI-paginations
+- GUI-panels
+- GUI-popovers
+- GUI-progress-bars
+- GUI-progress-ropes
+- ~~GUI-responsive-embeds~~
+- ~~GUI-responsive-margins~~
+- ~~GUI-responsive-toggles~~
+- GUI-switches
+- GUI-symbols
+- GUI-tabcordions
+- GUI-tables
+- GUI-templates
+- GUI-text-extensions
+- GUI-tooltips
+- GUI-wells
+- GUI_colors
+- GUI_fonts
+- GUI_grid
+- ~~GUI_javascript-helpers~~
+- GUI_text-styling
