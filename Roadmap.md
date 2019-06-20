@@ -52,7 +52,10 @@ Marking draft completion, for further discussion and review.
 - [ ] @westpac/template
 - [ ] @westpac/text-extension
 - [ ] @westpac/tooltip
-- [ ] @westpac/well
+- [x] @westpac/well
+  - [x] Default
+  - [x] Nested
+  - [x] Responsive
 
 ## Previous components
 Marked where likely unnecessary going forward.
