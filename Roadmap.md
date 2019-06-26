@@ -49,6 +49,10 @@ Marking draft completion, for further discussion and review.
 - [ ] @westpac/symbol
 - [x] @westpac/tabcordion
 - [ ] @westpac/table
+  - [ ] Default
+  - [ ] Striped
+  - [ ] Bordered
+  - [ ] Bordered striped
 - [ ] @westpac/template
 - [ ] @westpac/text-extension
 - [ ] @westpac/tooltip
