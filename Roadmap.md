@@ -54,6 +54,7 @@ Marking draft completion, for further discussion and review.
   - [ ] Striped
   - [ ] Bordered
   - [ ] Bordered striped
+  - [ ] Responsive
 - [ ] @westpac/template
 - [ ] @westpac/text-extension
 - [ ] @westpac/tooltip
