@@ -50,6 +50,7 @@ Marking draft completion, for further discussion and review.
 - [x] @westpac/tabcordion
 - [ ] @westpac/table
   - [ ] Default
+  - [ ] Highlights
   - [ ] Striped
   - [ ] Bordered
   - [ ] Bordered striped
