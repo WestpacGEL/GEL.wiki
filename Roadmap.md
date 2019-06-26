@@ -37,7 +37,13 @@ Marking draft completion, for further discussion and review.
 - [ ] @westpac/input-group
 - [ ] @westpac/label
 - [ ] @westpac/list-group
-- [ ] @westpac/list
+- [x] @westpac/list
+  - [x] Default
+  - [x] Link
+  - [x] Tick
+  - [x] Unstyled
+  - [x] Icon
+  - [ ] Sizing
 - [ ] @westpac/logo
 - [ ] @westpac/modal
 - [ ] @westpac/pagination
