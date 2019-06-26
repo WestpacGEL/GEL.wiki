@@ -46,6 +46,7 @@ Marking draft completion, for further discussion and review.
   - [ ] Sizing
 - [ ] @westpac/logo
 - [ ] @westpac/modal
+  - [ ] Sizing
 - [ ] @westpac/pagination
 - [ ] @westpac/panel
 - [ ] @westpac/popover
