@@ -44,9 +44,15 @@ Marking draft completion, for further discussion and review.
   - [x] Unstyled
   - [x] Icon
   - [ ] Sizing
+  - [ ] Integration Tests
+  - [ ] Unit Tests
+  - [ ] Docs
 - [ ] @westpac/logo
 - [ ] @westpac/modal
   - [ ] Sizing
+  - [ ] Integration Tests
+  - [ ] Unit Tests
+  - [ ] Docs
 - [ ] @westpac/pagination
 - [ ] @westpac/panel
 - [ ] @westpac/popover
