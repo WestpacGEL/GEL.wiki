@@ -15,9 +15,9 @@ Marking draft completion, for further discussion and review.
   - [x] Disabled state
   - [x] Active state
   - [x] Block
-  - [ ] Responsive block
+  - [x] Responsive block
   - [x] Sizing
-  - [ ] Responsive sizing
+  - [x] Responsive sizing
   - [x] Icons
   - [x] Justify: (NEW)
   - [ ] Button dropdowns
