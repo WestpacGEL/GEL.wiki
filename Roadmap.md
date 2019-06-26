@@ -62,12 +62,12 @@ Marking draft completion, for further discussion and review.
 - [ ] @westpac/symbol
 - [x] @westpac/tabcordion
 - [ ] @westpac/table
-  - [ ] Default
-  - [ ] Highlights
-  - [ ] Striped
-  - [ ] Bordered
-  - [ ] Bordered striped
-  - [ ] Responsive
+  - [x] Default
+  - [x] Highlights
+  - [x] Striped
+  - [x] Bordered
+  - [x] Bordered striped
+  - [x] Responsive
 - [ ] @westpac/template
 - [ ] @westpac/text-extension
 - [ ] @westpac/tooltip
