@@ -61,7 +61,7 @@ Marking draft completion, for further discussion and review.
 - [ ] @westpac/switch
 - [ ] @westpac/symbol
 - [x] @westpac/tabcordion
-- [ ] @westpac/table
+- [x] @westpac/table
   - [x] Default
   - [x] Highlights
   - [x] Striped
