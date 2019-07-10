@@ -54,7 +54,11 @@ Marking draft completion, for further discussion and review.
   - [ ] Unit Tests
   - [ ] Docs
 - [ ] @westpac/pagination
-- [ ] @westpac/panel
+- [x] @westpac/panel
+  - [x] Default (hero)
+  - [x] Hero
+  - [x] Responsive
+  - [ ] Tables
 - [ ] @westpac/popover
 - [ ] @westpac/progress-bar
 - [ ] @westpac/progress-rope
