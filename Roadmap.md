@@ -3,29 +3,9 @@
 Marking draft completion, for further discussion and review.
 - [ ] @westpac/alert
 - [x] @westpac/badge
-  - [x] Default
-  - [x] Links
-  - [x] Buttons
-  - [ ] Lists
 - [ ] @westpac/breadcrumb
 - [x] @westpac/button
-  - [x] Default
-  - [x] Tags
-  - [x] Soft
-  - [x] Disabled state
-  - [x] Active state
-  - [x] Block
-  - [x] Responsive block
-  - [x] Sizing
-  - [x] Responsive sizing
-  - [x] Icons
-  - [x] Justify: (NEW)
-  - [ ] Button dropdowns
-- [x] @westpac/button-group: (NEW — standalone, no longer part of Button) 
-  - [x] Default
-  - [x] Sizing
-  - [x] Block
-  - [x] Icons
+- [x] @westpac/button-group: (NEW — standalone, no longer part of Button)
 - [x] @westpac/core: (likely providing font, colours and text-styling?)
 - [ ] @westpac/form-base
 - [ ] @westpac/form-check
@@ -55,10 +35,6 @@ Marking draft completion, for further discussion and review.
   - [ ] Docs
 - [ ] @westpac/pagination
 - [x] @westpac/panel
-  - [x] Default (hero)
-  - [x] Hero
-  - [x] Responsive
-  - [ ] Tables
 - [ ] @westpac/popover
 - [ ] @westpac/progress-bar
 - [ ] @westpac/progress-rope
@@ -66,19 +42,10 @@ Marking draft completion, for further discussion and review.
 - [ ] @westpac/symbol
 - [x] @westpac/tabcordion
 - [x] @westpac/table
-  - [x] Default
-  - [x] Highlights
-  - [x] Striped
-  - [x] Bordered
-  - [x] Bordered striped
-  - [x] Responsive
 - [ ] @westpac/template
 - [ ] @westpac/text-extension
 - [ ] @westpac/tooltip
 - [x] @westpac/well
-  - [x] Default
-  - [x] Nested
-  - [x] Responsive
 
 ## Previous components
 Marked where likely unnecessary going forward.
