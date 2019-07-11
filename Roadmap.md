@@ -43,7 +43,6 @@ Marking draft completion, for further discussion and review.
 - [x] @westpac/tabcordion
 - [x] @westpac/table
 - [ ] @westpac/template
-- [ ] @westpac/text-extension
 - [ ] @westpac/tooltip
 - [x] @westpac/well
 
@@ -79,7 +78,7 @@ Marked where likely unnecessary going forward.
 - GUI-tabcordions
 - GUI-tables
 - GUI-templates
-- GUI-text-extensions
+- ~~GUI-text-extensions~~: Part of @westpac/core?
 - GUI-tooltips
 - GUI-wells
 - ~~GUI_colors~~: Part of @westpac/core?
