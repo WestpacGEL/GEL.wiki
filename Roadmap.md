@@ -7,7 +7,7 @@ Marking draft completion, for further discussion and review.
 - [x] @westpac/button
 - [x] @westpac/button-group: (NEW — standalone, no longer part of Button)
 - [x] @westpac/core: (likely providing font, colours and text-styling?)
-- [ ] @westpac/form-base
+- [ ] @westpac/form: (was form-base)
 - [ ] @westpac/form-check
 - [ ] @westpac/form-pod
 - [x] @westpac/grid
@@ -54,7 +54,7 @@ Marked where likely unnecessary going forward.
 - GUI-badges
 - GUI-breadcrumbs
 - GUI-buttons
-- GUI-form-base
+- GUI-form-base (rename as simply ‘Form’?)
 - GUI-form-checks
 - GUI-form-pods
 - GUI-icons
