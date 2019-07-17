@@ -15,7 +15,7 @@ Marking draft completion, for further discussion and review.
 - [ ] @westpac/image
 - [ ] @westpac/input-field
 - [ ] @westpac/input-group
-- [ ] @westpac/label
+- [x] @westpac/label
 - [ ] @westpac/list-group
 - [x] @westpac/list
   - [x] Default
