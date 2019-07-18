@@ -1,50 +1,36 @@
 # Components
 ## New components
 Marking draft completion, for further discussion and review.
-- [ ] @westpac/alert
-- [x] @westpac/badge
-- [ ] @westpac/breadcrumb
-- [x] @westpac/button
-- [x] @westpac/button-group: (NEW — standalone, no longer part of Button)
-- [x] @westpac/core: (likely providing font, colours and text-styling?)
-- [ ] @westpac/form: (was form-base)
-- [ ] @westpac/form-check
-- [ ] @westpac/form-pod
-- [x] @westpac/grid
-- [x] @westpac/icon
-- [ ] @westpac/image
-- [ ] @westpac/input-field
+- [ ] @westpac/alert M FLORE IN-PROGRESS
+- [x] @westpac/badge S JONNY COMPLETE
+- [ ] @westpac/breadcrumb M JEREMY
+- [x] @westpac/button L JONNY COMPLETE
+- [x] @westpac/button-group: (NEW — standalone, no longer part of Button) M JONNY COMPLETE
+- [x] @westpac/core: (likely providing font, colours and text-styling?) L JONNY IN-PROGRESS
+- [ ] @westpac/form: (was form-base) M JONNY IN-PROGRESS
+- [ ] @westpac/form-check M JONNY
+- [ ] @westpac/form-pod M JONNY
+- [x] @westpac/grid L THINKMILL COMPLETE
+- [x] @westpac/icon L THINKMILL COMPLETE
+- [ ] @westpac/input-field M JONNY
 - [ ] @westpac/input-group
-- [x] @westpac/label
-- [ ] @westpac/list-group
-- [x] @westpac/list
-  - [x] Default
-  - [x] Link
-  - [x] Tick
-  - [x] Unstyled
-  - [x] Icon
-  - [x] Sizing
-  - [ ] Integration Tests
-  - [ ] Unit Tests
-  - [ ] Docs
-- [ ] @westpac/logo
-- [x] @westpac/modal
-  - [x] Sizing
-  - [ ] Integration Tests
-  - [ ] Unit Tests
-  - [x] Docs
-- [ ] @westpac/pagination
-- [x] @westpac/panel
-- [ ] @westpac/popover
-- [ ] @westpac/progress-bar
-- [ ] @westpac/progress-rope
-- [ ] @westpac/switch
-- [ ] @westpac/symbol
-- [x] @westpac/tabcordion
-- [x] @westpac/table
-- [ ] @westpac/template
-- [ ] @westpac/tooltip
-- [x] @westpac/well
+- [x] @westpac/label S JONNY COMPLETE
+- [ ] @westpac/list-group S FLORE
+- [x] @westpac/list M JEREMY IN-PROGRESS
+- [ ] @westpac/logo: combine with @westpac/symbol (rename 'graphics') L ?? 
+- [x] @westpac/modal L JEREMY IN-REVIEW
+- [ ] @westpac/pagination M JEREMY
+- [x] @westpac/panel M JONNY COMPLETE
+- [ ] @westpac/popover L JEREMY
+- [ ] @westpac/progress-bar S FLORE
+- [ ] @westpac/progress-rope L JEREMY
+- [ ] @westpac/switch L FLORE IN-PROGRESS
+- [ ] @westpac/symbol: combine with @westpac/symbol (rename 'graphics') L ??
+- [x] @westpac/tabcordion L THINKMILL COMPLETE
+- [x] @westpac/table M JONNY COMPLETE
+- [ ] @westpac/template L JONNY
+- [ ] @westpac/tooltip L JEREMY
+- [x] @westpac/well S JONNY COMPLETE
 
 ## Previous components
 Marked where likely unnecessary going forward.
@@ -57,7 +43,7 @@ Marked where likely unnecessary going forward.
 - GUI-form-checks
 - GUI-form-pods
 - GUI-icons
-- GUI-images
+- ~~GUI-images~~
 - GUI-input-fields
 - GUI-input-groups
 - GUI-labels
