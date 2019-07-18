@@ -23,16 +23,16 @@ Marking draft completion, for further discussion and review.
   - [x] Tick
   - [x] Unstyled
   - [x] Icon
-  - [ ] Sizing
+  - [x] Sizing
   - [ ] Integration Tests
   - [ ] Unit Tests
   - [ ] Docs
 - [ ] @westpac/logo
-- [ ] @westpac/modal
-  - [ ] Sizing
+- [x] @westpac/modal
+  - [x] Sizing
   - [ ] Integration Tests
   - [ ] Unit Tests
-  - [ ] Docs
+  - [x] Docs
 - [ ] @westpac/pagination
 - [x] @westpac/panel
 - [ ] @westpac/popover
