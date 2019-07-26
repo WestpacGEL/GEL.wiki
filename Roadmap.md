@@ -1,7 +1,7 @@
 # Components
 ## New components
 Marking draft completion, for further discussion and review.
-- [ ] @westpac/alert M FLORE IN-PROGRESS
+- [x] @westpac/alert M FLORE COMPLETE
 - [x] @westpac/badge S JONNY COMPLETE
 - [ ] @westpac/breadcrumb M JEREMY
 - [x] @westpac/button L JONNY COMPLETE
