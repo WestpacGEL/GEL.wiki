@@ -9,14 +9,17 @@ Marking draft completion, for further discussion and review.
 - [x] @westpac/core: (likely providing font, colours and text-styling?) L JONNY IN-PROGRESS
 - [ ] @westpac/form: (was form-base) M JONNY IN-PROGRESS
 - [ ] @westpac/form-check M JONNY
+- [ ] @westpac/form-compacta M JONNY
+- [ ] @westpac/form-input M JONNY IN-REVIEW
 - [ ] @westpac/form-pod M JONNY
+- [ ] @westpac/form-repeat M
 - [x] @westpac/grid L THINKMILL COMPLETE
 - [x] @westpac/icon L THINKMILL COMPLETE
 - [ ] @westpac/input-field M JONNY
 - [ ] @westpac/input-group
 - [x] @westpac/label S JONNY COMPLETE
 - [ ] @westpac/list-group S FLORE
-- [x] @westpac/list M JEREMY IN-PROGRESS
+- [x] @westpac/list M JEREMY IN-REVIEW
 - [ ] @westpac/logo: combine with @westpac/symbol (rename 'graphics') L ?? 
 - [x] @westpac/modal L JEREMY IN-REVIEW
 - [ ] @westpac/pagination M JEREMY
