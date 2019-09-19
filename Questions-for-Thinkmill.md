@@ -7,7 +7,7 @@ Are the following assumptions correct / best-approach?
   - Currently the /brand/* folder's index.js files provide one global token object. Component keys have been used to separate 'local' styling concerns. I understand these settings should be separated into 'local tokens', unique to each component package.
   - We need some help understanding how local tokens have been set up. Are local tokens just exported variables within the React components, or is there a /brand/*/index.js file structure missing from the solution?
   - Tints: have implemented a `tint(color, amount)` function via a simple color dependency. Perhaps there's a better way?
-  - Relative units: we must use relative units to meet a11y requirements. After converting token values to rems I began thinking... Why not store in px and translate to rems when consuming inside compoments? Rem values are useless outside of the web.
+  - Relative units: we must use relative units to meet a11y requirements. After converting token values to rems I began thinking... Why not store in px and translate to rems when consuming inside components? Rem values are useless outside of the web.
 - Testing
   - How to write test scripts in Jest and Cypress
   - How to design tests, what to think about etc.
