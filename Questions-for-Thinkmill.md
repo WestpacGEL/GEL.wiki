@@ -80,7 +80,7 @@ Are the following assumptions correct / best-approach?
   - Should we just always pass our Emotion CSS objects through facepaint `mq()` even if the passed values don't include array values? This would ensure if a token is updated to use an array value it would style responsively as expected. Otherwise our component(s) code would have to be updated, bumped and re-published to support the token update 🤕
 - General
   - How is the `<head>` tags etc set up. Re meta tags (e.g. responsive viewport meta tag)... is this a concern of the GEL app at all, or the responsibility of the developer to implement? How do we handle this in the example environment?
-- (Guidelines)[https://github.com/WestpacGEL/GEL/wiki/Coding-guide]: Are the following coding guidelines correct...
+- [Guidelines](https://github.com/WestpacGEL/GEL/wiki/Coding-guide): Are the following coding guidelines correct...
   - Use rems except for... border-width, border-radius, outline, outline-offset, @media queries (until we discuss)
   - Boolean props follow the `isPropname` convention
   - Typecheck (propTypes) every component's props, whether its a simple style component (in src/styled.js) or a child component that receives props from a parent. Check all.
