@@ -56,7 +56,7 @@ Are the following assumptions correct / best-approach?
   - Icons: Buttons take Icon children. How are we best to style these? I've taken a leaf from Atlaskit's book, using iconAfter/iconBefore props. Simple enough. Thoughts?
   - Our approach with this has been to maximise the use of tokens; but since Button is quite complex, it can take numerous prop options (incl. size, appearance, soft and block) plus requiring :hover and :active state styling, it has made for a rather verbose token structure. Verbose tokens yes, but much simpler component code (and the power of publicly exposed button styling). Thoughts?
 - ButtonGroup
-  - Had a thought. This could really easily be merged into the FormCheck compoment; provided via prop `type="button"` (adding to radio and checkbox types). Thoughts?
+  - Had a thought. This could really easily be merged into the FormCheck component; provided via prop `type="button"` (adding to radio and checkbox types). Thoughts?
   - Currently setting button's borderRadius and border styling with CSS. Consider doing this programmatically, iterating children and applying borders as needed? Similar to InputGroup question.
 - InputGroup
   - Implemented by overriding children sub-component styling (border radiuses, borders etc). Should we do it this way, or using JS logic to style internals by knowing child index?
