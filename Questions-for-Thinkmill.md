@@ -33,7 +33,7 @@ Are the following assumptions correct / best-approach?
   - Symbols and Logos have been combined into the one component `Symbol` and follows a similar approach to Icon (created by TM)
   - As with Icon (#48)... is `aria-label` supported well enough by screen readers? Intopia have previously told us to use ‘sr-only’ technique for alt text
   - Multi-brand logos: The appropriate brand logo will render depending on the current theme context. Implemented via a new brand key (string) in the tokens. Is there a better way?
-  - Is 'Multibrand' the right name? Maybe we can drop the 'Multi' from the component name and just call these Logos 'Brand...' e.g. <BrandLogoLarge />?
+  - Is 'Multibrand' the right name? Maybe we can drop the 'Multi' from the component name and just call these Logos 'Brand...' e.g. `<BrandLogoLarge />`?
 - Icons
   - Would it be more conventional to name these components 'Icon' followed by the name ie. IconHouse, IconInfo, IconAlert (rather than HouseIcon, InfoIcon, AlertIcon)
   - As with Symbol (#64)... is aria-label supported well enough by screen readers? Intopia have previously told us to use sr-only for alt text
