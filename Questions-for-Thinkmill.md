@@ -16,7 +16,7 @@ Are the following assumptions correct / best-approach?
   - Also used to power isKeyboardUser mode (see Core)
 - Core
   - Styling: we've extended the core package's Theme component by adding a `Core` sub-component. Core provides global styling (resets, typography etc) within the Theme.Provider envionment using the Emotion `Global` component.
-  - Rems: Currently setting document (`<html>`) font-size to 62.5% (10px), giving us a px->rem conversion that's easy to work with. `<body>` resets this to `1.4rem` giving us our (unfortunately small) 14px base font size. This is set in tokens.
+  - Rems: Currently setting document (`<html>`) font-size to 62.5% (10px), giving us a px->rem conversion that's easy to work with. `<body>` resets this to `1.4rem` giving us our (unfortunately small) 14px base font size. This is set in tokens. I know this 'reset to a workable 10px' method is greatly debated on the webs.
   - isKeyboardUser mode: uses Context to provide child components access to this state (triggered on tab press, as per GUI2.0 approach)
   - Removed the xs breakpoint (from tokens). XS provided as the viewport width < sm (ie. `breakpoints.sm - 1` if required). Facepaint is mobile first and takes the default (xs) setting as the first value passed in facepaint array.
 - Fonts
