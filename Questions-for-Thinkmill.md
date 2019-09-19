@@ -72,6 +72,7 @@ Are the following assumptions correct / best-approach?
   - Table wrapper class `table-wrapper` doesn't feel right. Panel refers to this selector.
 - Helpers
   - SrOnly and SrSkipLink (simple) components are found in the one accessibility-helpers package
+  - Have built a Hide component, can pass it an `isShow` prop with boolean facepaint array values. Have played around with using this to append CSS display:none to children's emotion CSS object. Keen to run it past you.
 - Testing/Example environment
   - Might need to rethink the sidebar so we have access to the viewport 'edge-to-edge' (i.e. more accurate testing in XS)
   - Example environment should really utilise our Core and Template components (i.e. more accurate environment for testing... typography, background colour, responsive page wrapper etc.)
