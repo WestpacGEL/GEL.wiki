@@ -4,7 +4,7 @@
   * outline
   * outline-offset
   * @media queries (until we discuss)
-* Boolean props follow the `isPropname` convention
+* Boolean props follow the `isPropname` convention (currently except for `disabled` and `invalid` props which are passed as html attributes, not sure if we should use isDisabled and isInvalid, then typecheck and render as html attributes)
 * Typecheck (propTypes) every component's props, whether its a simple style component (in src/styled.js) or a child component that receives props from a parent. Check all.
   * Provide simple concise description (comment) for each propType declaration
   * Supplement with any further helpful usage details as appropriate
