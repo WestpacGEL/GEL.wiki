@@ -94,6 +94,7 @@ Are the following assumptions correct / best-approach?
     - Need to change svg color based on props
     - currently using svgtotinydatauri package to help with this
   - Controlled Components
+    - Best practise
     - is it safe to assume that an onChange function will always be passed?
       - currently have a pattern to handle no function being passed, is this correct?
 - General
