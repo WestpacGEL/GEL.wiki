@@ -14,6 +14,7 @@ Are the following assumptions correct / best-approach?
 - React Context
   - We've used Context to pass parent props to sometimes deep nested sub-components (e.g. Form)
   - Also used to power isKeyboardUser mode (see Core)
+  - Best way to allow specific props to be set on a parent component (for all children to consume) and individually on children; without defaultProps getting in the way. e.g. Form and TextInput... Form context has no default, and TextInput checks for size prop passed from Form context, then for props passed to TextInput itself. Is this the way to handle this pattern?
 - Core
   - Styling: we've extended the core package's Theme component by adding a `Core` sub-component. Core provides global styling (resets, typography etc) within the Theme.Provider envionment using the Emotion `Global` component.
   - Rems: Currently setting document (`<html>`) font-size to 62.5% (10px), giving us a px->rem conversion that's easy to work with. `<body>` resets this to `1.4rem` giving us our (unfortunately small) 14px base font size. This is set in tokens. I know this 'reset to a workable 10px' method is greatly debated on the webs.
