@@ -80,6 +80,22 @@ Are the following assumptions correct / best-approach?
   - Example environment should really utilise our Core and Template components (i.e. more accurate environment for testing... typography, background colour, responsive page wrapper etc.)
 - Emotion
   - Should we just always pass our Emotion CSS objects through facepaint `mq()` even if the passed values don't include array values? This would ensure if a token is updated to use an array value it would style responsively as expected. Otherwise our component(s) code would have to be updated, bumped and re-published to support the token update 🤕
+  - Stance on using classes and targeting them from parent components
+- React
+  - Props
+    - Is there a way to differentiate between a prop passed or a default prop
+    - Extent of proptype checking, is it really necessary to prop check simple styled components
+    - Should we be using a custom proptype checker to test that children are the correct components
+  - Transitions
+    - recommended library/method for doing them
+  - Focus handling and trapping
+    - recommended library/method for doing them
+  - Best practise for using SVG's as backgroundImageUrls
+    - Need to change svg color based on props
+    - currently using svgtotinydatauri package to help with this
+  - Controlled Components
+    - is it safe to assume that an onChange function will always be passed?
+      - currently have a pattern to handle no function being passed, is this correct?
 - General
   - How is the `<head>` tags etc set up. Re meta tags (e.g. responsive viewport meta tag)... is this a concern of the GEL app at all, or the responsibility of the developer to implement? How do we handle this in the example environment?
 - [Guidelines](https://github.com/WestpacGEL/GEL/wiki/Coding-guide): Are the following coding guidelines correct...
