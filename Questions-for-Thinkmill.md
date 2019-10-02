@@ -64,6 +64,7 @@ Are the following assumptions correct / best-approach?
 - Table component currently only provides the parent wrapping. Row and cell (children) elements are composed with standard html elements. Are there any benefits in abstracting these standard html elements into React components?
 - Responsive table (wrapper) element enabled via prop. Maybe this should be the default? noResponsive prop to disable?
 - Table wrapper class `table-responsive` doesn't feel right. Used by Panel component styling; responsive table styling reset when placed inside Panel.
+- `.table-highlight` class doesn't feel very react-esque
 
 ## Button
 - Icons: Buttons take Icon children. How are we best to style these? I've taken a leaf from Atlaskit's book, using iconAfter/iconBefore props. Simple enough. Thoughts?
