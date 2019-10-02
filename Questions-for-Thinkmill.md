@@ -2,44 +2,82 @@
 Are the following assumptions correct / best-approach?
 
 ## Tokens
-- Currently the /brand/* folder's index.js files provide one global token object. Component keys have been used to separate 'local' styling concerns. I understand these settings should be separated into 'local tokens', unique to each component package.
-- We need some help understanding how local tokens have been set up. Are local tokens just exported variables within the React components, or is there a /brand/*/index.js file structure missing from the solution?
-- Tints: have implemented a `tint(color, amount)` function via a simple color dependency. Perhaps there's a better way?
-- Relative units: we must use relative units to meet a11y requirements. After converting token values to rems I began thinking... Why not store in px and translate to rems when consuming inside components? Rem values are useless outside of the web.
+- [x] Currently the /brand/* folder's index.js files provide one global token object. Component keys have been used to separate 'local' styling concerns. I understand these settings should be separated into 'local tokens', unique to each component package. '
+- [x] We need some help understanding how local tokens have been set up. Are local tokens just exported variables within the React components, or is there a /brand/*/index.js file structure missing from the solution?
+
+_Tokens concept and use case has been explained. Inside a component we style as per normal. Externally we store global settings in tokens (colours, type, layout etc). Transformers help us to get what we need for our consuming environment (ie. rem units and hex colours for web). Token implementation updated since, and we're all on the same page now_ 👍
+
+- [x] Tints: have implemented a `tint(color, amount)` function via a simple color dependency. Perhaps there's a better way?
+
+_New implementation of tints has been implemented via the web transformer. Each colour key gets a tint key to use, e.g. `Tokens.COLORS.tints.primary50` (50% tint of primary)
+
+- [x] Relative units: we must use relative units to meet a11y requirements. After converting token values to rems I began thinking... Why not store in px and translate to rems when consuming inside components? Rem values are useless outside of the web.
+
+_Use rem units internally, apart from border/outline widths (strokes). We store px based (minWidth) breakpoint values in LAYOUT token`_
 
 ## Testing
-- How to write test scripts in Jest and Cypress
-- How to design tests, what to think about etc.
+- [ ] How to write test scripts in Jest and Cypress
+- [ ] How to design tests, what to think about etc.
 
 
 ## React Context
-- We've used Context to pass parent props to sometimes deep nested sub-components (e.g. Form)
-- Also used to power isKeyboardUser mode (see Core)
-- Best way to allow specific props to be set on a parent component (for all children to consume) and individually on children; without defaultProps getting in the way. e.g. Form and TextInput... Form context has no default, and TextInput checks for size prop passed from Form context, then for props passed to TextInput itself. Is this the way to handle this pattern?
+- [x] We've used Context to pass parent props to sometimes deep nested sub-components (e.g. Form)
+
+_Great. Good stuff. High-five! We will use this more, instead of prop-drilling via the cloneElement() pattern_
+
+- [x] Also used to power isKeyboardUser mode (see Core)
+
+_We will implement this slightly differently. Flipping the approach, see below in Core. _
+
+- [x] Best way to allow specific props to be set on a parent component (for all children to consume) and individually on children; without defaultProps getting in the way. e.g. Form and TextInput... Form context has no default, and TextInput checks for size prop passed from Form context, then for props passed to TextInput itself. Is this the way to handle this pattern?
+
+_If default props get in the way you don't set them; set them in code. There is no way to determine if a prop is set via implementation or via default props. Generally we want to get the value via the element's prop, then from Context, then by a default set in code. e.g. `const textInputInline = inline || formContext.inline || false;`_
 
 ## Core
-- Styling: we've extended the core package's Theme component by adding a `Core` sub-component. Core provides global styling (resets, typography etc) within the Theme.Provider envionment using the Emotion `Global` component.
-- Rems: Currently setting document (`<html>`) font-size to 62.5% (10px), giving us a px->rem conversion that's easy to work with. `<body>` resets this to `1.4rem` giving us our (unfortunately small) 14px base font size. This is set in tokens. I know this 'reset to a workable 10px' method is greatly debated on the webs.
-- isKeyboardUser mode: uses Context to provide child components access to this state (triggered on tab press, as per GUI2.0 approach)
-- Removed the xs breakpoint (from tokens). XS provided as the viewport width < sm (ie. `breakpoints.sm - 1` if required). Facepaint is mobile first and takes the default (xs) setting as the first value passed in facepaint array.
+- [x] Styling: we've extended the core package's Theme component by adding a `Core` sub-component. Core provides global styling (resets, typography etc) within the Theme.Provider environment using the Emotion `Global` component.
+
+_Many of these typographic resets will move to a new `Body` component._
+
+- [x] Rems: Currently setting document (`<html>`) font-size to 62.5% (10px), giving us a px->rem conversion that's easy to work with. `<body>` resets this to `1.4rem` giving us our (unfortunately small) 14px base font size. This is set in tokens. I know this 'reset to a workable 10px' method is greatly debated on the webs.
+
+_We will remove the 10px reset. Document font size will be the browser default (16px). The 14px body reset likely to move to the Body component. This will mean we may need to set fontSize for some components._
+
+- [x] isKeyboardUser mode: uses Context to provide child components access to this state (triggered on tab press, as per GUI2.0 approach)
+
+_We will flip the approach here. There will be a `isMouseMode` flag, set as a class on body element. This flag will be set by default, and removed when tab key is pressed. The logic to power this will be provided by a simple vanilla JS script; rather than within our React environment. The result of this is that we can globally style :focus outline, and override to remove when `.isMouseMode` is found. This flipped approach is safer as we can be certain we're only removing default focus outline styling when necessary._
+
+- [x] Removed the xs breakpoint (from tokens). XS provided as the viewport width < sm (ie. `breakpoints.sm - 1` if required). Facepaint is mobile first and takes the default (xs) setting as the first value passed in facepaint array.
+
+_I didn't receive any complaints from TM. Assuming this is ok._
 
 ## Fonts
-- We have stored the font names/weights in tokens and pulled these through in Core
-- How do we bring these into our solution for testing?
-- Assuming these will not be published due to licensing restrictions. Need to document where devs should to save the webfont files, how to deploy etc.
+- [x] We have stored the font names/weights in tokens and pulled these through in Core
+- [x] How do we bring these into our solution for testing?
+- [x] Assuming these will not be published due to licensing restrictions. Need to document where devs should to save the webfont files, how to deploy etc.
+
+_TYPE token takes care of this. The body font stack fontFamily and brand fontFamily name and @font-face (file paths) are set in this token. The web transformer gets us the CSS (@font-face) output we need._
 
 ## Form
-- One package (form) comprising of the bitsy little layout/styling components required to compose a form
-- Form input components are found in separate packages (eg. TextInput, FormCheck, Button, ButtonGroup etc.)
-- Should we auto-generate form element IDs? If so, also expose a prop to override this?
-- A single TextInput component has been built to render Text inputs, Selects and Textareas. These share the same props (size, width, invalid, tag etc.)
-- Select dropdown arrow/caret icon rendered via data-uri SVG background using a simple SVG->data-uri dependency. Approach also used for list bullets.
+- [ ] One package (form) comprising of the bitsy little layout/styling components required to compose a form
+- [ ] Form input components are found in separate packages (eg. TextInput, FormCheck, Button, ButtonGroup etc.)
+- [ ] Should we auto-generate form element IDs? If so, also expose a prop to override this?
+- [ ] A single TextInput component has been built to render Text inputs, Selects and Textareas. These share the same props (size, width, invalid, tag etc.)
+- [ ] Select dropdown arrow/caret icon rendered via data-uri SVG background using a simple SVG->data-uri dependency. Approach also used for list bullets.
 
 ## Symbols/Logos
-- Symbols and Logos have been combined into the one component `Symbol` and follows a similar approach to Icon (created by TM)
-- As with Icon (#48)... is `aria-label` supported well enough by screen readers? Intopia have previously told us to use ‘sr-only’ technique for alt text
-- Multi-brand logos: The appropriate brand logo will render depending on the current theme context. Implemented via a new brand key (string) in the tokens. Is there a better way?
-- Is 'Multibrand' the right name? Maybe we can drop the 'Multi' from the component name and just call these Logos 'Brand...' e.g. `<BrandLogoLarge />`?
+- [x] Symbols and Logos have been combined into the one component `Symbol` and follows a similar approach to Icon (created by TM)
+
+_This will change. Icons will also, as we have to consider code-splitting. The TM built Icon doesn't provide that yet._
+
+- [ ] As with Icon (#48)... is `aria-label` supported well enough by screen readers? Intopia have previously told us to use ‘sr-only’ technique for alt text
+
+- [x] Multi-brand logos: The appropriate brand logo will render depending on the current theme context. Implemented via a new brand key (string) in the tokens. Is there a better way?
+
+_Yeah this is not the right implementation approach. To discuss further. 'Tokens' was mentioned 🤔..._ 
+
+- [x] Is 'Multibrand' the right name? Maybe we can drop the 'Multi' from the component name and just call these Logos 'Brand...' e.g. `<BrandLogoLarge />`?
+
+_`LogoLarge` would be a better name. We'll get to this soonish._
 
 ## Icons
 - Would it be more conventional to name these components 'Icon' followed by the name ie. IconHouse, IconInfo, IconAlert (rather than HouseIcon, InfoIcon, AlertIcon)
