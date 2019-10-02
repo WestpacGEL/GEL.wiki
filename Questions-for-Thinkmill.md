@@ -80,65 +80,89 @@ _Yeah this is not the right implementation approach. To discuss further. 'Tokens
 _`LogoLarge` would be a better name. We'll get to this soonish._
 
 ## Icons
-- Would it be more conventional to name these components 'Icon' followed by the name ie. IconHouse, IconInfo, IconAlert (rather than HouseIcon, InfoIcon, AlertIcon)
-- As with Symbol (#64)... is aria-label supported well enough by screen readers? Intopia have previously told us to use sr-only for alt text
+- [ ] Would it be more conventional to name these components 'Icon' followed by the name ie. IconHouse, IconInfo, IconAlert (rather than HouseIcon, InfoIcon, AlertIcon)
+
+- [ ] As with Symbol... is `aria-label` supported well enough by screen readers? Intopia have previously told us to use sr-only for alt text
 
 ## Alert
-- Should the alert box remain in the DOM after closing, or simply CSS hide? Legacy system consideration?
-- Should we be using the Button component or just a regular button for the close option? Also with Modal component.
+- [ ]Should the alert box remain in the DOM after closing, or simply CSS hide? Legacy system consideration?
+
+- [x] Should we be using the Button component or just a regular button for the close option? Also with Modal component.
+
+_Dom has previously told me to be 'atomic' and reuse the components we already have_
 
 ## Badge/Label
-- Should we just combine these into the one component? They are 99% the same. Badges can be links, Labels cannot. `tag` and `appearance` props would allow us to consolidate these. FWIW: labels/badges are rarely used.
+- [ ] Should we just combine these into the one component? They are 99% the same. Badges can be links, Labels cannot. `tag` and `appearance` props would allow us to consolidate these. FWIW: labels/badges are rarely used.
 
 ## List
-- List appearance nesting issues (props overriding children)
-- Have issue in docs with children prop mapping not working correctly so nested colors are incorrect
-- How to handle children proptype checking. Having issues checking via PropTypes.shape
+- [x] List appearance nesting issues (props overriding children)
+- [x] Have issue in docs with children prop mapping not working correctly so nested colors are incorrect
+
+_Will move to Context rather than pop-drilling approach. Will likely fix the docs issue._
+
+- [ ] How to handle children proptype checking. Having issues checking via PropTypes.shape
 
 ## Modal
-- Whether separate modal header and body components are necessary
+- [ ] Whether separate modal header and body components are necessary
 
 ## Table
-- Table component currently only provides the parent wrapping. Row and cell (children) elements are composed with standard html elements. Are there any benefits in abstracting these standard html elements into React components?
-- Responsive table (wrapper) element enabled via prop. Maybe this should be the default? noResponsive prop to disable?
-- Table wrapper class `table-responsive` doesn't feel right. Used by Panel component styling; responsive table styling reset when placed inside Panel.
-- `.table-highlight` class doesn't feel very react-esque
+- [ ] Table component currently only provides the parent wrapping. Row and cell (children) elements are composed with standard html elements. Are there any benefits in abstracting these standard html elements into React components?
+- [ ] Responsive table (wrapper) element enabled via prop. Maybe this should be the default? noResponsive prop to disable?
+
+- [x] Table wrapper class `table-responsive` doesn't feel right. Used by Panel component styling; responsive table styling reset when placed inside Panel.
+
+_We will use a prop to provide the style reset_
+
+- [ ] `.table-highlight` class doesn't feel very react-esque
 
 ## Button
-- Icons: Buttons take Icon children. How are we best to style these? I've taken a leaf from Atlaskit's book, using iconAfter/iconBefore props. Simple enough. Thoughts?
-- Our approach with this has been to maximise the use of tokens; but since Button is quite complex, it can take numerous prop options (incl. size, appearance, soft and block) plus requiring :hover and :active state styling, it has made for a rather verbose token structure. Verbose tokens yes, but much simpler component code (and the power of publicly exposed button styling). Thoughts?
-- Best way to render gap between adjacent inline buttons? InlineWrapper wrapper component? Should that add marginLeft styling to each adjacent sibling?
+- [ ] Icons: Buttons take Icon children. How are we best to style these? I've taken a leaf from Atlaskit's book, using iconAfter/iconBefore props. Simple enough. Thoughts?
+
+- [x] Our approach with this has been to maximise the use of tokens; but since Button is quite complex, it can take numerous prop options (incl. size, appearance, soft and block) plus requiring :hover and :active state styling, it has made for a rather verbose token structure. Verbose tokens yes, but much simpler component code (and the power of publicly exposed button styling). Thoughts?
+
+_Less of a problem when new token structure is implemented and the style values are brought inside._
+
+- [ ] Best way to render gap between adjacent inline buttons? InlineWrapper wrapper component? Should that add marginLeft styling to each adjacent sibling?
 
 ## ButtonGroup
-- Had a thought. This could really easily be merged into the FormCheck component; provided via prop `type="button"` (adding to radio and checkbox types). Thoughts?
-- Currently setting button's borderRadius and border styling with CSS. Consider doing this programmatically, iterating children and applying borders as needed? Similar to InputGroup question.
+- [x] Had a thought. This could really easily be merged into the FormCheck component; provided via prop `type="button"` (adding to radio and checkbox types). Thoughts?
+
+_Maybe down the track. ButtonGroup has a Button dependency, FormCheck does not (currently). Probably best as its own component._
+
+- [ ] Currently setting button's borderRadius and border styling with CSS. Consider doing this programmatically, iterating children and applying borders as needed? Similar to InputGroup question.
 
 ## InputGroup
-- Implemented by overriding children sub-component styling (border radiuses, borders etc). Should we do it this way, or using JS logic to style internals by knowing child index?
-- :first-child SSR warning. How to get around this?
+- [ ] Implemented by overriding children sub-component styling (border radiuses, borders etc). Should we do it this way, or using JS logic to style internals by knowing child index?
+- [ ] :first-child SSR warning. How to get around this?
 
 ## FormPod
-- Is the 'slots' method the best approach? (see FormPodFooter and FormPodActions)
-- Best way to provide FormPodContactList (passing data to items prop)?
+- [ ] Is the 'slots' method the best approach? (see FormPodFooter and FormPodActions)
+- [ ] Best way to provide FormPodContactList (passing data to items prop)?
 
 ## Breadcrumb
-- Separator icon (>) as embeded SVG icon, or background image (data-uri) as with select carets and list bullets?
+- [ ] Separator icon (>) as embeded SVG icon, or background image (data-uri) as with select carets and list bullets?
 
 ## Panel
-- Styling children: Is the cloneElement() approach the best way to style Panel's children (i.e. PanelHeader, PanelBody & PanelFooter) when access to a parent prop is required? We could add a className on the child components and select them via child selector in emotion, use the styled component approach to target the child component (see https://emotion.sh/docs/styled#targeting-another-emotion-component) or use Context? Question applies to many components.
-- Do we need to export TableHeader and TableFooter components? Can we just take props for the header title and footer text?
-- Table wrapper class `table-wrapper` doesn't feel right. Panel refers to this selector.
+- [x] Styling children: Is the cloneElement() approach the best way to style Panel's children (i.e. PanelHeader, PanelBody & PanelFooter) when access to a parent prop is required? We could add a className on the child components and select them via child selector in emotion, use the styled component approach to target the child component (see https://emotion.sh/docs/styled#targeting-another-emotion-component) or use Context? Question applies to many components.
+
+_We will generally use Context to pass values to children (see above)_
+
+- [ ] Do we need to export TableHeader and TableFooter components? Can we just take props for the header title and footer text?
+
+- [x] Table wrapper class `table-wrapper` doesn't feel right. Panel refers to this selector.
+
+_We will pass a prop to provide this special styling, or likely make a separate `PanelTable` component which extends `Table`._
 
 ## Helpers
-- SrOnly and SrSkipLink (simple) components are found in the one accessibility-helpers package
-- Have built a Hide component, can pass it an `isShow` prop with boolean facepaint array values. Have played around with using this to append CSS display:none to children's emotion CSS object. Keen to run it past you.
+- [ ] SrOnly and SrSkipLink (simple) components are found in the one accessibility-helpers package
+- [ ] Have built a Hide component, can pass it an `isShow` prop with boolean facepaint array values. Have played around with using this to append CSS display:none to children's emotion CSS object. Keen to run it past you.
 
 ## Testing/Example environment
-- Might need to rethink the sidebar so we have access to the viewport 'edge-to-edge' (i.e. more accurate testing in XS)
-- Example environment should really utilise our Core and Template components (i.e. more accurate environment for testing... typography, background colour, responsive page wrapper etc.)
+- [ ] Might need to rethink the sidebar so we have access to the viewport 'edge-to-edge' (i.e. more accurate testing in XS)
+- [ ] Example environment should really utilise our Core and Template components (i.e. more accurate environment for testing... typography, background colour, responsive page wrapper etc.)
 
 ## Emotion
-- Should we just always pass our Emotion CSS objects through facepaint `mq()` even if the passed values don't include array values? This would ensure if a token is updated to use an array value it would style responsively as expected. Otherwise our component(s) code would have to be updated, bumped and re-published to support the token update 🤕
+- [ ] Should we just always pass our Emotion CSS objects through facepaint `mq()` even if the passed values don't include array values? This would ensure if a token is updated to use an array value it would style responsively as expected. Otherwise our component(s) code would have to be updated, bumped and re-published to support the token update 🤕
 
 ## React
 - Props
