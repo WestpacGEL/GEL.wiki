@@ -9,7 +9,7 @@ _Tokens concept and use case has been explained. Inside a component we style as 
 
 - [x] Tints: have implemented a `tint(color, amount)` function via a simple color dependency. Perhaps there's a better way?
 
-_New implementation of tints has been implemented via the web transformer. Each colour key gets a tint key to use, e.g. `Tokens.COLORS.tints.primary50` (50% tint of primary)
+_New implementation of tints has been implemented via the web transformer. Each colour key gets a tint key to use, e.g. `Tokens.COLORS.tints.primary50` (50% tint of primary)_
 
 - [x] Relative units: we must use relative units to meet a11y requirements. After converting token values to rems I began thinking... Why not store in px and translate to rems when consuming inside components? Rem values are useless outside of the web.
 
@@ -27,7 +27,7 @@ _Great. Good stuff. High-five! We will use this more, instead of prop-drilling v
 
 - [x] Also used to power isKeyboardUser mode (see Core)
 
-_We will implement this slightly differently. Flipping the approach, see below in Core. _
+_We will implement this slightly differently. Flipping the approach, see below in Core._
 
 - [x] Best way to allow specific props to be set on a parent component (for all children to consume) and individually on children; without defaultProps getting in the way. e.g. Form and TextInput... Form context has no default, and TextInput checks for size prop passed from Form context, then for props passed to TextInput itself. Is this the way to handle this pattern?
 
@@ -69,7 +69,7 @@ _TYPE token takes care of this. The body font stack fontFamily and brand fontFam
 
 _This will change. Icons will also, as we have to consider code-splitting. The TM built Icon doesn't provide that yet._
 
-- [ ] As with Icon (#48)... is `aria-label` supported well enough by screen readers? Intopia have previously told us to use ‘sr-only’ technique for alt text
+- [ ] As with Icon... is `aria-label` supported well enough by screen readers? Intopia have previously told us to use ‘sr-only’ technique for alt text
 
 - [x] Multi-brand logos: The appropriate brand logo will render depending on the current theme context. Implemented via a new brand key (string) in the tokens. Is there a better way?
 
@@ -81,11 +81,10 @@ _`LogoLarge` would be a better name. We'll get to this soonish._
 
 ## Icons
 - [ ] Would it be more conventional to name these components 'Icon' followed by the name ie. IconHouse, IconInfo, IconAlert (rather than HouseIcon, InfoIcon, AlertIcon)
-
 - [ ] As with Symbol... is `aria-label` supported well enough by screen readers? Intopia have previously told us to use sr-only for alt text
 
 ## Alert
-- [ ]Should the alert box remain in the DOM after closing, or simply CSS hide? Legacy system consideration?
+- [ ] Should the alert box remain in the DOM after closing, or simply CSS hide? Legacy system consideration?
 
 - [x] Should we be using the Button component or just a regular button for the close option? Also with Modal component.
 
@@ -120,7 +119,7 @@ _We will use a prop to provide the style reset_
 
 - [x] Our approach with this has been to maximise the use of tokens; but since Button is quite complex, it can take numerous prop options (incl. size, appearance, soft and block) plus requiring :hover and :active state styling, it has made for a rather verbose token structure. Verbose tokens yes, but much simpler component code (and the power of publicly exposed button styling). Thoughts?
 
-_Less of a problem when new token structure is implemented and the style values are brought inside._
+_Less of a problem when new token structure is implemented and the style values are brought inside the component._
 
 - [ ] Best way to render gap between adjacent inline buttons? InlineWrapper wrapper component? Should that add marginLeft styling to each adjacent sibling?
 
@@ -162,43 +161,62 @@ _We will pass a prop to provide this special styling, or likely make a separate 
 - [ ] Example environment should really utilise our Core and Template components (i.e. more accurate environment for testing... typography, background colour, responsive page wrapper etc.)
 
 ## Emotion
-- [ ] Should we just always pass our Emotion CSS objects through facepaint `mq()` even if the passed values don't include array values? This would ensure if a token is updated to use an array value it would style responsively as expected. Otherwise our component(s) code would have to be updated, bumped and re-published to support the token update 🤕
+- [x] Should we just always pass our Emotion CSS objects through facepaint `mq()` even if the passed values don't include array values? This would ensure if a token is updated to use an array value it would style responsively as expected. Otherwise our component(s) code would have to be updated, bumped and re-published to support the token update 🤕
+
+_Not a problem, tokens aren't what I thought they were._
 
 ## React
 - Props
-  - Is there a way to differentiate between a prop passed or a default prop
-  - Extent of proptype checking, is it really necessary to prop check simple styled components
-  - Should we be using a custom proptype checker to test that children are the correct components
+  - [ ] Is there a way to differentiate between a prop passed or a default prop
+  - [ ] Extent of proptype checking, is it really necessary to prop check simple styled components
+  - [ ] Should we be using a custom proptype checker to test that children are the correct components
 - Transitions
-  - recommended library/method for doing them
+  - [ ] recommended library/method for doing them
 - Focus handling and trapping
-  - recommended library/method for doing them
+  - [ ] recommended library/method for doing them
 - Best practise for using SVG's as backgroundImageUrls
-  - Need to change svg color based on props
-  - currently using svgtotinydatauri package to help with this
+  - [ ] Need to change svg color based on props
+  - [ ] currently using svgtotinydatauri package to help with this
 - Controlled Components
-  - Best practise
-  - is it safe to assume that an onChange function will always be passed?
-    - currently have a pattern to handle no function being passed, is this correct?
+  - [ ] Best practise
+  - [ ] is it safe to assume that an onChange function will always be passed? - currently have a pattern to handle no function being passed, is this correct?
 
 ## General
-- How is the `<head>` tags etc set up. Re meta tags (e.g. responsive viewport meta tag)... is this a concern of the GEL app at all, or the responsibility of the developer to implement? How do we handle this in the example environment?
+- [ ] How is the `<head>` tags etc set up. Re meta tags (e.g. responsive viewport meta tag)... is this a concern of the GEL app at all, or the responsibility of the developer to implement? How do we handle this in the example environment?
 
 ## [Guidelines](https://github.com/WestpacGEL/GEL/wiki/Coding-guide): Are the following coding guidelines correct...
-- Use rems except for... border-width, border-radius, outline, outline-offset, @media queries (until we discuss)
-- Boolean props follow the `isPropname` convention (currently except for `disabled` and `invalid` props which are passed as html attributes, not sure if we should use isDisabled and isInvalid, then typecheck and render as html attributes)
-- Typecheck (propTypes) every component's props, whether its a simple style component (in src/styled.js) or a child component that receives props from a parent. Check all.
+- [ ] Use rems except for... border-width, border-radius, outline, outline-offset, @media queries (until we discuss)
+
+- [x] Boolean props follow the `isPropname` convention (currently except for `disabled` and `invalid` props which are passed as html attributes, not sure if we should use isDisabled and isInvalid, then typecheck and render as html attributes)
+
+_We've decided to drop this. No 'is'._
+
+- [ ] Typecheck (propTypes) every component's props, whether its a simple style component (in src/styled.js) or a child component that receives props from a parent. Check all.
   - Provide simple concise description (comment) for each propType declaration
   - Supplement with any further helpful usage details as appropriate
   - Don't mention default values within these comments, these are automatically rendered in a props table within dev docs
-- Group multiple style objects, nest within a variable to keep styles tidy, as appropriate
-- Props accept an array value to set values per breakpoint, as appropriate
-- 'Tokenise' all styles providing 'characteristics of design'
-- Provide a `tag` prop to set the component’s outer element if beneficial
-- Consider checking element type when cloning child elements, so new props aren‘t unnecessarily passed to all child components
-- Use Context to share parent props, rather than deep ‘prop drilling’, as appropriate
-- Use HTML elements (e.g. checkbox/radio) and CSS selectors (e.g. :checked) to handle the styling of component state. e.g. Checkboxes, radios, switches etc., rather than relying on React state to visually style the state. This will help us power our legacy (non-react) version.
+
+- [x] Group multiple style objects, nest within a variable to keep styles tidy, as appropriate
+
+_Incorrect. Inline all the styles, unless there is a considerable amount of styling concern ie. Button_
+
+- [ ] Props accept an array value to set values per breakpoint, as appropriate
+
+- [x] 'Tokenise' all styles providing 'characteristics of design'
+
+_Incorrect. This isn't what tokens are. Misunderstood, soz._
+
+- [ ] Provide a `tag` prop to set the component’s outer element if beneficial
+- [ ] Consider checking element type when cloning child elements, so new props aren‘t unnecessarily passed to all child components
+
+- [x] Use Context to share parent props, rather than deep ‘prop drilling’, as appropriate
+
+_Correct_
+
+- [x] Use HTML elements (e.g. checkbox/radio) and CSS selectors (e.g. :checked) to handle the styling of component state. e.g. Checkboxes, radios, switches etc., rather than relying on React state to visually style the state. This will help us power our legacy (non-react) version.
+
+_Incorrect. We render (hidden) html checkboxes/radios because it's good practice and helps a11y users etc., but don't render active/checked styling based on the html state. Our inputs are to be 'controlled components'. We use react state to style our custom active toggle marks (🔘/☑️ etc)._
 
 ## Some issues we've come across
-  - Packages added via bolt/yarn add ... are making package.json fail CI (due to formatting)
-  - Symbols package docs not rendering props table
+  - [ ] Packages added via bolt/yarn add ... are making package.json fail CI (due to formatting)
+  - [ ] Symbols package docs not rendering props table
