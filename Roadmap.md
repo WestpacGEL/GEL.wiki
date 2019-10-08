@@ -1,7 +1,7 @@
 # Components
 ## New components
 Marking draft completion, for further discussion and review.
-- [x] @westpac/alert M FLORE COMPLETE https://github.com/WestpacGEL/GEL/issues/47
+- [x] @westpac/alert M FLORE COMPLETE
 - [x] @westpac/badge S JONNY COMPLETE
 - [ ] @westpac/breadcrumb M JEREMY
 - [x] @westpac/button L JONNY COMPLETE
