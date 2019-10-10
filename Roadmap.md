@@ -1,43 +1,56 @@
-# Components
-## New components
-Marking draft completion, for further discussion and review.
-- [x] @westpac/alert M FLORE COMPLETE
-- [x] @westpac/badge S JONNY COMPLETE
-- [ ] @westpac/breadcrumb M FLORE IN-PR
-- [x] @westpac/button L JONNY COMPLETE
-- [x] @westpac/button-group: (NEW — standalone, no longer part of Button) M JONNY COMPLETE
-- [x] @westpac/core: (likely providing font, colours and text-styling?) L JONNY IN-PROGRESS
-- [ ] @westpac/form: (was form-base) M JONNY IN-PROGRESS
-- [ ] @westpac/form-check M JONNY
-- [ ] @westpac/form-compacta M JONNY
-- [ ] @westpac/form-input M JONNY IN-REVIEW
-- [ ] @westpac/form-pod M JONNY
-- [ ] @westpac/form-repeat M
-- [x] @westpac/grid L THINKMILL COMPLETE
-- [x] @westpac/icon L THINKMILL COMPLETE
-- [ ] @westpac/input-field M JONNY
-- [ ] @westpac/input-group FLORE TO-UPDATE
-- [x] @westpac/label S JONNY COMPLETE
-- [ ] @westpac/list-group S FLORE TO-UPDATE
-- [x] @westpac/list M JEREMY UPDATING/FIXING
-- [ ] @westpac/logo: combine with @westpac/symbol (rename 'graphics') L ?? 
-- [x] @westpac/modal L JEREMY IN-PR
-- [ ] @westpac/pagination M FLORE IN-PROGRESS
-- [x] @westpac/panel M JONNY COMPLETE
-- [ ] @westpac/popover L JEREMY IN-PROGRESS
-- [ ] @westpac/progress-bar S FLORE IN-PR
-- [ ] @westpac/progress-rope L JEREMY IN-PROGRESS
-- [ ] @westpac/switch L FLORE IN-PROGRESS
-- [ ] @westpac/symbol: combine with @westpac/symbol (rename 'graphics') L ??
-- [x] @westpac/tabcordion L THINKMILL COMPLETE
-- [x] @westpac/table M JONNY COMPLETE
-- [ ] @westpac/template L JONNY
-- [ ] @westpac/tooltip L JEREMY IN-PROGRESS
-- [x] @westpac/well S JONNY COMPLETE
+# New React components
 
-## Previous components
+Packages marked [x] have been built by the GEL team. Let’s call them ‘drafts’ (they’re a first pass, awaiting further review).
+
+## By Thinkmill (untouched by GEL team)
+- @westpac/grid
+- @westpac/tabcordion
+
+## Merged drafts (merged into `gel-develop`)
+- [x] @westpac/alert
+- [x] @westpac/button
+- [x] @westpac/button-group: (NEW — standalone, no longer part of Button)
+- [x] @westpac/core (commits since TM built)
+- [x] @westpac/icon (commits since TM built)
+- [x] @westpac/input-field: (was text-input)
+- [x] @westpac/panel
+- [x] @westpac/table
+- [x] @westpac/well
+- [x] @westpac/breadcrumb (to merge)
+- [x] @westpac/progress-bar
+
+## Un-merged drafts (PRs open)
+- [x] @westpac/form: (was form-base)
+- [x] @westpac/text-input
+- [x] @westpac/accessibility-helpers
+- [x] @westpac/badge
+- [x] @westpac/label
+- [x] @westpac/symbol: (was symbols & logos)
+- [x] @westpac/modal
+- [x] @westpac/form-check
+- [x] @westpac/input-group
+
+## Un-merged drafts (WIP)
+- [ ] @westpac/template
+- [ ] @westpac/progress-rope
+- [ ] @westpac/form-pod
+- [ ] @westpac/switch
+- [ ] @westpac/tooltip
+- [ ] @westpac/list-group
+- [ ] @westpac/pagination
+- [ ] @westpac/popover
+- [ ] @westpac/list
+
+## Not yet attempted
+- [ ] @westpac/form-compacta
+- [ ] @westpac/form-repeat
+
+
+
+
+# Previous components
 Marked where likely unnecessary going forward.
-- ~~GUI-accessibility-helpers~~
+- GUI-accessibility-helpers
 - GUI-alerts
 - GUI-badges
 - GUI-breadcrumbs
