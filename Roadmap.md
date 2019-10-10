@@ -3,7 +3,7 @@
 Marking draft completion, for further discussion and review.
 - [x] @westpac/alert M FLORE COMPLETE
 - [x] @westpac/badge S JONNY COMPLETE
-- [ ] @westpac/breadcrumb M FLORE
+- [ ] @westpac/breadcrumb M FLORE IN-PR
 - [x] @westpac/button L JONNY COMPLETE
 - [x] @westpac/button-group: (NEW — standalone, no longer part of Button) M JONNY COMPLETE
 - [x] @westpac/core: (likely providing font, colours and text-styling?) L JONNY IN-PROGRESS
@@ -16,16 +16,16 @@ Marking draft completion, for further discussion and review.
 - [x] @westpac/grid L THINKMILL COMPLETE
 - [x] @westpac/icon L THINKMILL COMPLETE
 - [ ] @westpac/input-field M JONNY
-- [ ] @westpac/input-group
+- [ ] @westpac/input-group FLORE TO-UPDATE
 - [x] @westpac/label S JONNY COMPLETE
-- [ ] @westpac/list-group S FLORE
+- [ ] @westpac/list-group S FLORE TO-UPDATE
 - [x] @westpac/list M JEREMY UPDATING/FIXING
 - [ ] @westpac/logo: combine with @westpac/symbol (rename 'graphics') L ?? 
 - [x] @westpac/modal L JEREMY IN-PR
-- [ ] @westpac/pagination M FLORE
+- [ ] @westpac/pagination M FLORE IN-PROGRESS
 - [x] @westpac/panel M JONNY COMPLETE
 - [ ] @westpac/popover L JEREMY IN-PROGRESS
-- [ ] @westpac/progress-bar S FLORE
+- [ ] @westpac/progress-bar S FLORE IN-PR
 - [ ] @westpac/progress-rope L JEREMY IN-PROGRESS
 - [ ] @westpac/switch L FLORE IN-PROGRESS
 - [ ] @westpac/symbol: combine with @westpac/symbol (rename 'graphics') L ??
