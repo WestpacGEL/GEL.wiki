@@ -7,38 +7,38 @@ Packages marked [x] have been built by the GEL team. Let’s call them ‘drafts
 - @westpac/tabcordion
 
 ## Merged drafts (merged into `gel-develop`)
+- [x] @westpac/accessibility-helpers
 - [x] @westpac/alert
+- [x] @westpac/badge
+- [x] @westpac/breadcrumb (to merge)
 - [x] @westpac/button
 - [x] @westpac/button-group: (NEW — standalone, no longer part of Button)
 - [x] @westpac/core (commits since TM built)
+- [x] @westpac/form-check
 - [x] @westpac/icon (commits since TM built)
+- [x] @westpac/label
 - [x] @westpac/panel
+- [x] @westpac/progress-bar
+- [x] @westpac/symbol: (was symbols & logos)
 - [x] @westpac/table
 - [x] @westpac/well
-- [x] @westpac/breadcrumb (to merge)
-- [x] @westpac/progress-bar
 
 ## Un-merged drafts (PRs open)
+- [x] @westpac/form-pod
 - [x] @westpac/form: (was form-base)
-- [x] @westpac/text-input
-- [x] @westpac/accessibility-helpers
-- [x] @westpac/badge
-- [x] @westpac/label
-- [x] @westpac/symbol: (was symbols & logos)
 - [x] @westpac/modal
-- [x] @westpac/form-check
-- [x] @westpac/input-group
+- [x] @westpac/text-input
 
 ## Un-merged drafts (WIP)
-- [ ] @westpac/template
-- [ ] @westpac/progress-rope
-- [ ] @westpac/form-pod
-- [ ] @westpac/switch
-- [ ] @westpac/tooltip
+- [x] @westpac/input-group
+- [ ] @westpac/list
 - [ ] @westpac/list-group
 - [ ] @westpac/pagination
 - [ ] @westpac/popover
-- [ ] @westpac/list
+- [ ] @westpac/progress-rope
+- [ ] @westpac/switch
+- [ ] @westpac/template
+- [ ] @westpac/tooltip
 
 ## Not yet attempted
 - [ ] @westpac/form-compacta
