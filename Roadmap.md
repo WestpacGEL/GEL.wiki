@@ -12,7 +12,6 @@ Packages marked [x] have been built by the GEL team. Let’s call them ‘drafts
 - [x] @westpac/button-group: (NEW — standalone, no longer part of Button)
 - [x] @westpac/core (commits since TM built)
 - [x] @westpac/icon (commits since TM built)
-- [x] @westpac/input-field: (was text-input)
 - [x] @westpac/panel
 - [x] @westpac/table
 - [x] @westpac/well
