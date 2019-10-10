@@ -29,7 +29,7 @@ Packages marked [x] have been built by the GEL team. Let’s call them ‘drafts
 - [x] @westpac/modal
 - [x] @westpac/text-input
 
-## Un-merged drafts (WIP)
+## WIPs
 - [x] @westpac/input-group
 - [ ] @westpac/list
 - [ ] @westpac/list-group
