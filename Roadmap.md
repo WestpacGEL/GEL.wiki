@@ -15,6 +15,8 @@ Packages marked [x] have been built by the GEL team. Let’s call them ‘drafts
 - [x] @westpac/core (commits since TM built)
 - [x] @westpac/form-check
 - [x] @westpac/icon (commits since TM built)
+- [x] @westpac/list-group
+- [x] @westpac/pagination
 - [x] @westpac/panel
 - [x] @westpac/progress-bar
 - [x] @westpac/symbol: (was symbols & logos)
@@ -32,8 +34,6 @@ Packages marked [x] have been built by the GEL team. Let’s call them ‘drafts
 ## WIPs
 - [x] @westpac/input-group
 - [ ] @westpac/list
-- [ ] @westpac/list-group
-- [ ] @westpac/pagination
 - [ ] @westpac/popover
 - [ ] @westpac/progress-rope
 - [ ] @westpac/switch
