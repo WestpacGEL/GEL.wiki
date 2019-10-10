@@ -131,7 +131,7 @@ Are the following assumptions correct / best-approach?
 - [ ] Currently setting button's borderRadius and border styling with CSS. Consider doing this programmatically, iterating children and applying borders as needed? Similar to InputGroup question.
 
 ## InputGroup
-- [ ] Implemented by overriding children sub-component styling (border radiuses, borders etc). Should we do it this way, or using JS logic to style internals by knowing child index?
+- [ ] We originally implemented this by overriding children sub-component CSS styling (border radiuses, borders etc), but refactored to use JS logic (first/last props) to style internals by knowing child index
 - [ ] :first-child SSR warning. How to get around this?
 
 ## FormPod
@@ -139,7 +139,7 @@ Are the following assumptions correct / best-approach?
 - [ ] Best way to provide FormPodContactList (passing data to items prop)?
 
 ## Breadcrumb
-- [ ] Separator icon (>) as embeded SVG icon, or background image (data-uri) as with select carets and list bullets?
+- [ ] Separator icon (>) as embedded SVG icon, or background image (data-uri) as with select carets and list bullets?
 
 ## Panel
 - [x] Styling children: Is the cloneElement() approach the best way to style Panel's children (i.e. PanelHeader, PanelBody & PanelFooter) when access to a parent prop is required? We could add a className on the child components and select them via child selector in emotion, use the styled component approach to target the child component (see https://emotion.sh/docs/styled#targeting-another-emotion-component) or use Context? Question applies to many components.
