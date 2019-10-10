@@ -41,6 +41,7 @@ Packages marked [x] have been built by the GEL team. Let’s call them ‘drafts
 - [ ] @westpac/tooltip
 
 ## Not yet attempted
+- [ ] @westpac/body: (text styling stuff)
 - [ ] @westpac/form-compacta
 - [ ] @westpac/form-repeat
 
