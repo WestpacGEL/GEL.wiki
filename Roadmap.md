@@ -9,14 +9,12 @@ Packages marked [x] have been built by the GEL team. Let’s call them ‘drafts
 ## Merged drafts (merged into `gel-develop`)
 - [x] @westpac/accessibility-helpers
 - [x] @westpac/alert
-- [x] @westpac/badge
 - [x] @westpac/breadcrumb (to merge)
 - [x] @westpac/button
 - [x] @westpac/button-group: (NEW — standalone, no longer part of Button)
 - [x] @westpac/core (commits since TM built)
 - [x] @westpac/form-check
 - [x] @westpac/icon (commits since TM built)
-- [x] @westpac/label
 - [x] @westpac/panel
 - [x] @westpac/progress-bar
 - [x] @westpac/symbol: (was symbols & logos)
@@ -24,8 +22,10 @@ Packages marked [x] have been built by the GEL team. Let’s call them ‘drafts
 - [x] @westpac/well
 
 ## Un-merged drafts (PRs open)
+- [x] @westpac/badge
 - [x] @westpac/form-pod
 - [x] @westpac/form: (was form-base)
+- [x] @westpac/label
 - [x] @westpac/modal
 - [x] @westpac/text-input
 
