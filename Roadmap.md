@@ -23,8 +23,7 @@ Packages marked [x] have been built by the GEL team. Let’s call them ‘drafts
 - [x] @westpac/table
 - [x] @westpac/well
 - [x] @westpac/input-group
-
-## Un-merged drafts (PRs open)
+- [x] @westpac/list
 - [x] @westpac/badge
 - [x] @westpac/form-pod
 - [x] @westpac/form: (was form-base)
@@ -33,12 +32,11 @@ Packages marked [x] have been built by the GEL team. Let’s call them ‘drafts
 - [x] @westpac/text-input
 
 ## WIPs
-- [ ] @westpac/list
-- [ ] @westpac/popover
-- [ ] @westpac/progress-rope
-- [ ] @westpac/switch
-- [ ] @westpac/template
-- [ ] @westpac/tooltip
+- [ ] @westpac/popover [JEREMY]
+- [ ] @westpac/progress-rope [JEREMY]
+- [ ] @westpac/switch  [FLORE]
+- [ ] @westpac/template [JONNY]
+- [ ] @westpac/tooltip [JEREMY]
 
 ## Not yet attempted
 - [ ] @westpac/body: (text styling stuff)
