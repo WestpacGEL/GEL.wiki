@@ -25,18 +25,18 @@ Packages marked [x] have been built by the GEL team. Let’s call them ‘drafts
 - [x] @westpac/modal
 - [x] @westpac/pagination
 - [x] @westpac/panel
+- [x] @westpac/popover
 - [x] @westpac/progress-bar
 - [x] @westpac/symbol: (was symbols & logos)
 - [x] @westpac/table
 - [x] @westpac/text-input
+- [x] @westpac/tooltip
 - [x] @westpac/well
 
 ## WIPs
-- [ ] @westpac/popover [JEREMY]
 - [ ] @westpac/progress-rope [JEREMY]
-- [ ] @westpac/switch  [FLORE]
+- [ ] @westpac/switch [FLORE]
 - [ ] @westpac/template [JONNY]
-- [ ] @westpac/tooltip [JEREMY]
 
 ## Not yet attempted
 - [ ] @westpac/body: (text styling stuff)
