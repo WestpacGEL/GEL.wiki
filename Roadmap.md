@@ -27,6 +27,7 @@ Packages marked [x] have been built by the GEL team. Let’s call them ‘drafts
 - [x] @westpac/panel
 - [x] @westpac/popover
 - [x] @westpac/progress-bar
+- [x] @westpac/switch
 - [x] @westpac/symbol: (was symbols & logos)
 - [x] @westpac/table
 - [x] @westpac/text-input
@@ -35,7 +36,6 @@ Packages marked [x] have been built by the GEL team. Let’s call them ‘drafts
 
 ## WIPs
 - [ ] @westpac/progress-rope [JEREMY]
-- [ ] @westpac/switch [FLORE]
 - [ ] @westpac/template [JONNY]
 
 ## Not yet attempted
