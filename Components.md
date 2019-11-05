@@ -1,5 +1,3 @@
-# Components
-
 ### @westpac/a11y
 - [x] SkipLink
 - [x] VisuallyHidden
