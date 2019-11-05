@@ -1,4 +1,5 @@
-## Components
+# Components
+
 ### @westpac/a11y
 - [x] SkipLink
 - [x] VisuallyHidden
@@ -137,7 +138,3 @@
 
 ### @westpac/well
 - [x] Well
-
-
-## Patterns
-
