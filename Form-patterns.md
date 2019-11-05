@@ -1,5 +1,3 @@
-# Form patterns
-
 ### Generic
 - [ ] Multi-line compacta
 - [ ] Search for something
