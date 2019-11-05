@@ -60,9 +60,6 @@
 ### @westpac/heading
 - [x] Heading
 
-### @westpac/core
-- [x] Cell
-
 ### @westpac/icon
 - [x] Icon
 
