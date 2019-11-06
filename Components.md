@@ -1,3 +1,18 @@
+## Backlog
+
+### @westpac/form-compacta
+- [ ] FormCompacta
+
+### @westpac/form-repeat
+- [ ] FormRepeat
+
+### @westpac/list-group
+- [x] ListGroup
+- [x] Item
+
+### @westpac/template
+- [ ] Template
+
 ## Being developed
 
 ### @westpac/a11y
@@ -77,10 +92,6 @@
 - [x] List
 - [x] Item
 
-### @westpac/list-group
-- [x] ListGroup
-- [x] Item
-
 ### @westpac/modal
 - [x] Modal
 - [x] Header
@@ -135,14 +146,3 @@
 
 ### @westpac/well
 - [x] Well
-
-## Backlog
-
-### @westpac/form-compacta
-- [ ] FormCompacta
-
-### @westpac/form-repeat
-- [ ] FormRepeat
-
-### @westpac/template
-- [ ] Template
