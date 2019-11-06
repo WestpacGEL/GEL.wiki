@@ -1,5 +1,18 @@
 ## Backlog
 
+### @westpac/form
+- [ ] ChitChat
+- [ ] ErrorMessage
+- [ ] Fieldset
+- [ ] Form
+- [ ] FormGroup
+- [ ] FormLabel
+- [ ] FormSection
+- [ ] FormSectionImg
+- [ ] Hint
+- [ ] InputCluster
+- [ ] Item
+
 ### @westpac/form-compacta
 - [ ] FormCompacta
 
@@ -12,6 +25,9 @@
 
 ### @westpac/template
 - [ ] Template
+
+***
+
 
 ## Being developed
 
@@ -41,19 +57,6 @@
 
 ### @westpac/core
 - [x] GEL
-
-### @westpac/form
-- [ ] ChitChat
-- [ ] ErrorMessage
-- [ ] Fieldset
-- [ ] Form
-- [ ] FormGroup
-- [ ] FormLabel
-- [ ] FormSection
-- [ ] FormSectionImg
-- [ ] Hint
-- [ ] InputCluster
-- [ ] Item
 
 ### @westpac/form-check
 - [x] FormCheck
