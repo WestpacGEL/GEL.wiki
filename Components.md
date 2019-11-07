@@ -16,6 +16,16 @@
 ### @westpac/form-compacta
 - [ ] FormCompacta
 
+### @westpac/form-pod
+- [ ] FormPod
+- [ ] FormPodActions
+- [ ] FormPodActionsText
+- [ ] FormPodContactList
+- [ ] FormPodIndicator
+- [ ] FormPodPanel
+- [ ] FormPodPanelBody
+- [ ] FormPodPanelFooter
+
 ### @westpac/form-repeat
 - [ ] FormRepeat
 
@@ -61,16 +71,6 @@
 ### @westpac/form-check
 - [x] FormCheck
 - [x] Option
-
-### @westpac/form-pod
-- [ ] FormPod
-- [ ] FormPodActions
-- [ ] FormPodActionsText
-- [ ] FormPodContactList
-- [ ] FormPodIndicator
-- [ ] FormPodPanel
-- [ ] FormPodPanelBody
-- [ ] FormPodPanelFooter
 
 ### @westpac/grid
 - [x] Cell
